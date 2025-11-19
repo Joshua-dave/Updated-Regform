@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css"> <!-- External CSS -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Registration Form</h2>
+    <p class="subtitle">Please fill out all fields carefully. All information will be kept confidential.</p>
+
+    <form id="regForm">
+
+      <!-- Personal Information -->
+      <h3>Personal Information</h3>
+      <label>Full Name</label>
+      <input type="text" id="fullname" placeholder="Enter your full name">
+      <div id="nameError" class="error"></div>
+
+      <label>Date of Birth</label>
+      <input type="date" id="dob">
+      <div id="dobError" class="error"></div>
+
+      <label>Gender</label>
+      <select id="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+      <div id="genderError" class="error"></div>
+
+      <label>Contact Number</label>
+      <input type="text" id="contact" placeholder="e.g. 09123456789">
+      <div id="contactError" class="error"></div>
+
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter your email address">
+      <div id="emailError" class="error"></div>
+
+      <label>Address</label>
+      <textarea id="address" placeholder="Enter your complete address"></textarea>
+      <div id="addressError" class="error"></div>
+
+      <!-- Academic Information -->
+      <h3>Academic Information</h3>
+      <label>Student ID</label>
+      <input type="text" id="studentID" placeholder="Enter your student ID">
+      <div id="studentIDError" class="error"></div>
+
+      <label>Course</label>
+      <select id="course">
+        <option value="">Select Course</option>
+        <option value="BSIT">BSIT - Information Technology</option>
+        <option value="BSCS">BSCS - Computer Science</option>
+        <option value="BSEd">BSEd - Education</option>
+        <option value="BSBA">BSBA - Business Administration</option>
+        <option value="BSN">BSN - Nursing</option>
+      </select>
+      <div id="courseError" class="error"></div>
+
+      <label>Year Level</label>
+      <select id="yearLevel">
+        <option value="">Select Year Level</option>
+        <option value="1st Year">1st Year</option>
+        <option value="2nd Year">2nd Year</option>
+        <option value="3rd Year">3rd Year</option>
+        <option value="4th Year">4th Year</option>
+      </select>
+      <div id="yearError" class="error"></div>
+
+      <!-- Account Information -->
+      <h3>Account Information</h3>
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter a strong password">
+      <div id="passwordError" class="error"></div>
+
+      <label>Confirm Password</label>
+      <input type="password" id="confirmPassword" placeholder="Re-enter your password">
+      <div id="confirmPasswordError" class="error"></div>
+
+      <label><input type="checkbox" id="showPassword"> Show Password</label>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+    <p id="successMessage" class="success-message"></p>
+  </div>
+
+  <script src="script.js"></script> <!-- External JS -->
+</body>
+</html>
